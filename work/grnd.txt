@@ -435,8 +435,8 @@
 	  count, physical byte stride and signed range. )
 	{
 	    55 56 53 8B B7 <dGRnativeptr mtp bytesperunit> 8D 34 B7 8B 8F <dGRnativecount mtp bytesperunit>
-	    85 C9 0F 84 C2 00 00 00 8B 9F <dbrtlseed mtp bytesperunit> 8B
-	    AF <dSUbh mtp bytesperunit> 69 DB 35 4E 5A 01 43 89 D8 C1
+	    85 C9 0F 84 C4 00 00 00 8B 9F <dbrtlseed mtp bytesperunit> 8B
+	    AF <dSUbh mtp bytesperunit> 69 DB 35 4E 5A 01 FF C3 89 D8 C1
 	    E8 10 25 FF 7F 00 00 0F AF 87 <dGRnativerange mtp bytesperunit> 99
 	    F7 BF <dGRnativescale mtp bytesperunit> 89 87 <dSUhv mtp bytesperunit> 89 C2 81 E2 FF 00
 	    00 00 89 16 89 C2 81 E2 FF 00 00 00
@@ -445,7 +445,7 @@
 	    01 00 01 C1 E8 08 89 C2 81 E2 FF 00
 	    00 00 31 D5 69 ED 93 01 00 01 C1 E8
 	    08 25 FF 00 00 00 31 C5 69 ED 93 01
-	    00 01 03 B7 <dGRnativestep mtp bytesperunit> 49 75 82 89 9F <dbrtlseed mtp bytesperunit> 89
+	    00 01 03 B7 <dGRnativestep mtp bytesperunit> FF C9 75 80 89 9F <dbrtlseed mtp bytesperunit> 89
 	    AF <dSUbh mtp bytesperunit> 89 AF <dSUhx mtp bytesperunit> 8B 87 <dGRnativecount mtp bytesperunit> 01 87 <dSUbnc mtp bytesperunit> 8B
 	    87 <dGRnativerange mtp bytesperunit> 89 87 <dbrtln mtp bytesperunit> 8B 87 <dSUhv mtp bytesperunit> 89 87 <dMBval mtp bytesperunit> 89
 	    C1 5B 5E 5D
@@ -457,11 +457,11 @@
 	  so the same kernel preserves both the ascending 200-wide terrain walk
 	  and the descending 256-wide texture walk. )
 	{
-	    55 56 53 8B 97 <dGRnativepasses mtp bytesperunit> 85 D2 7E 49 8B AF
+	    55 56 53 8B 97 <dGRnativepasses mtp bytesperunit> 85 D2 7E 4B 8B AF
 	    <dGRnativerow mtp bytesperunit> 8B B7 <dGRnativeptr mtp bytesperunit> 8D 34 B7 8B 8F <dGRnativecount mtp bytesperunit> 8B 06
 	    03 46 04 03 04 2E 03 44 2E 04 89 87
 	    <dGRn mtp bytesperunit> C1 E8 02 25 FF 00 00 00 89 06 89
-	    87 <dMBval mtp bytesperunit> 03 B7 <dGRnativestep mtp bytesperunit> 49 75 D5 4A 75 C3 89
+	    87 <dMBval mtp bytesperunit> 03 B7 <dGRnativestep mtp bytesperunit> FF C9 75 D4 FF CA 75 C1 89
 	    97 <dGRnativepasses mtp bytesperunit> 5B 5E 5D
 	}
 	end;
@@ -474,7 +474,7 @@
 	    9F <dGRlevel mtp bytesperunit> 8B 97 <dGRabs mtp bytesperunit> 8B 06 25 FF 00 00 00
 	    39 D0 72 0E 01 D8 83 F8 7F 76 09 B8
 	    7F 00 00 00 EB 02 31 C0 89 06 89 87
-	    <dMBval mtp bytesperunit> 83 C6 04 49 75 D7 5B 5E
+	    <dMBval mtp bytesperunit> 83 C6 04 FF C9 75 D6 5B 5E
 	}
 	end;
 
@@ -493,8 +493,8 @@
 	    31 D5 69 ED 93 01 00 01 C1 E8 08 89
 	    C2 81 E2 FF 00 00 00 31 D5 69 ED 93
 	    01 00 01 C1 E8 08 25 FF 00 00 00 31
-	    C5 69 ED 93 01 00 01 83 C6 04 49 0F
-	    85 6B FF FF FF 89 9F <dSUfseed mtp bytesperunit> 89 AF <dSUfh mtp bytesperunit> 89
+	    C5 69 ED 93 01 00 01 83 C6 04 FF C9 0F
+	    85 6A FF FF FF 89 9F <dSUfseed mtp bytesperunit> 89 AF <dSUfh mtp bytesperunit> 89
 	    AF <dSUhx mtp bytesperunit> 8B 87 <dGRnativecount mtp bytesperunit> 01 87 <dSUfn mtp bytesperunit> 8B 87 <dSUfval mtp bytesperunit> 89
 	    C1 8B 87 <dGRnativevalue mtp bytesperunit> 89 87 <dMBval mtp bytesperunit> 5B 5E 5D
 	}
