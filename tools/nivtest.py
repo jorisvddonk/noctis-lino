@@ -54,7 +54,11 @@ PHASE_NAMES = {
     8: "merge", 9: "terminator", 10: "post", 11: "palette",
     12: "done",
 }
-DEFAULT_GAP = bytes.fromhex("000000000000000000000000C509F054")
+# Fallback farmalloc header used when no -gap is supplied. This is the value
+# observed on 8371 of 8418 captured bodies (see the nivgen_planets sheet); the
+# previous constant (...C509F054) appeared on none of them. Only bodies whose
+# heap state differed carry something else, and those are passed explicitly.
+DEFAULT_GAP = bytes.fromhex("000000000000000000000000C509E951")
 
 
 def u32(value: int) -> int:
